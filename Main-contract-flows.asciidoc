@@ -1,5 +1,5 @@
 
-= Flujos principales
+= Flujos principales (borrador)
 
 _Los tipos de intercambio de datos se harán en JSON. No se mencionan estas
 transformaciones en las descripciones de los flujos._
@@ -37,8 +37,24 @@ pendiente de aprobación.
 ** Se almacena la acción en el histórico del contrato.
 ** Se establece la fecha de valor del contrato.
 ** Se invoca al servicio de cambio de estados: Contract>>APPROBED
-*** (continuar)
+** Se genera un mensaje en la cola de generación de portfolios
 
 En este punto el contrato quedaría pendiente de la recepción del pago inicial.
 
 == Flujo de entrada de recepción del pago inicial
+
+* Se establece la fecha de efecto de la orden de pago
+* Se invoca al servicio de cambio de estados: Contract>>STARTED
+* Se persiste la información del contrato
+* Se transforma el mensaje en el canal a la orden de pago
+* Se invoca al servicio de cambio de estados: Order>>TO_PROCESS
+* Se persiste la información de la órden
+* Se encola la orden en la cola de procesamiento
+
+== Flujo de entrada de la cola de procesamiento de órdenes
+
+TODO
+
+== Flujo de entrada de la cola de valorización de órdenes
+
+TODO
