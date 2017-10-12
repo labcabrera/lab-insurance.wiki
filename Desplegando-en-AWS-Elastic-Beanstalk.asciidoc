@@ -48,3 +48,11 @@ server:
 De tal modo que utiliza la variable $PORT si no está definida o el valor por defecto cuando no lo está.
 
 Finalmente seleccionamos el _instance profile_ y el _service role_ que ya tenemos creados previamente, revisamos si nuestra configuración es correcta y voila, si no nos hemos equivocado en ningún paso tendremos nuestra aplicación creándose y lista para ser invocada.
+
+En la ventana principal encontraremos al lado del _Environment ID_ la URL de nuestra aplicación con el formato:
+
+----
+${name}.${region}.elasticbeanstalk.com
+----
+
+Desde la página de EC2 de AWS podremos parar y arrancar las instancias cuando deseemos.
