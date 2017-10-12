@@ -10,17 +10,17 @@ Una vez creado la aplicación en Beanstalk iremos a _Actions » Create environme
 
 Seleccionaremos el tipo _Web server_:
 
-_Predefined configuration: java_
-_Environment type: load balancing_
+* _Predefined configuration: java_
+* _Environment type: load balancing_
 
 Después en la elección del _source_ subiremos manualmente el jar generado localmente (de momento en local no tengo montado nada de integración contínua)
 
 La configuración de _deployment_ la dejamos como viene por defecto:
 
-_Policy: rolling_
-_Healthy threshold: ok_
-_Ignore health check: false_
-_Batch size: 30%_
+* _Policy: rolling_
+* _Healthy threshold: ok_
+* _Ignore health check: false_
+* _Batch size: 30%_
 
 En la informacion de entorno seleccionaremos el nombre. En este caso estoy utilizando `lab-insurance-${moduleName}`
 
