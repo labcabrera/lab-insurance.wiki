@@ -1,5 +1,7 @@
 = Listado de puertos utilizados
 
+A continuación un listado de los puertos que se utilizan localmente:
+
 [options="header"]
 |===
 |Environment                | Port | Gateways                   | Port 
