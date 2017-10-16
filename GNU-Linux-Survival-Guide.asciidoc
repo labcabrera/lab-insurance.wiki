@@ -70,6 +70,7 @@ Alternative usage:
 |Mount                      | `mount /dev/{sdax} /home/user/folder`
 |Umount                     | `umount /home/user/folder`
 |Mount SSH                  | `sshfs user@host:/home/user /mnt/folder`
+|Safe delete                | `shred -f -n ${count} -u ${resources}`
 |===
 
 === File search
