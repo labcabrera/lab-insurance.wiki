@@ -6,9 +6,9 @@ A continuación un listado de los puertos que se utilizan localmente:
 |===
 |Environment                | Port | Gateways                   | Port 
 |cloud-config               | 8888 | contract                   | 8090
-|eureka                     | 8070 | legal-entity               | 8091
-|zuul                       | 8080 | portfolio                  | 8092
-|                           |      | asset                      | 8093 
+|oauth2-server              | 8060 | legal-entity               | 8091
+|eureka                     | 8070 | portfolio                  | 8092
+|zuul                       | 8080 | asset                      | 8093 
 |                           |      | order                      | 8094
 |                           |      | accounting                 | 8095
 |                           |      | contract-creation          | 8096
