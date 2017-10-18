@@ -189,7 +189,8 @@ export HTTPS_PROXY=$http_proxy
 |Update                         | `git fetch; git pull`
 |Local commit                   | `git commit (-a\|${fileFilter}) -m "Comments"`
 |List branches                  | `git branch -a`
-|Create local branch            | `git checkout -b branchName` 
+|Create local branch            | `git checkout -b branchName`
+|Switch branch                  | `git checkout branchName`
 |Override local changes         | `git fetch --all; git reset --hard origin/master`
 |Initialize local repo          | `git init`
 |Create patch                   | `git diff > name.patch`
