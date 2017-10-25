@@ -353,6 +353,21 @@ else
 fi
 ----
 
+== Common configuration preferences
+
+~/.vimrc
+----
+color slate
+
+syntax on
+
+set paste
+set hlsearch
+set mouse=v
+set ruler
+----
+
+
 ////
 
 Generar un pendrive bootable a partir de una ISO
