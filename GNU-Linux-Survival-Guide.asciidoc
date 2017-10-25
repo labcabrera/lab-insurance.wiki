@@ -309,6 +309,16 @@ cat ~/.local/share/applications/mimeapps.list
 
 === SSH login without password prompt
 
+Option 1: edit ~/.netrc with following format:
+
+----
+machine ${host}
+login ${username}
+password ${password}
+----
+
+Option 2:
+
 ----
 #!/usr/bin/expect
 spawn scp ${source} user@host:${target}
