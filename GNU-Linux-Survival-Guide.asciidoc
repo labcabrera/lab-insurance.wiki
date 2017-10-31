@@ -160,6 +160,13 @@ Deprecated
 |OS detection                   | `nmap -O ${host}`
 |===
 
+=== DNS
+/etc/resolv.conf 
+
+=== Date sync
+/etc/ntp.conf
+
+
 === Configure proxy
 ----
 #!/bin/bash
@@ -254,6 +261,10 @@ smbmount //hsost/resorce ${folder} -o rw,username=xxxpassword=xxx
 |Every ocurrence in file         | `:%s/OLD/NEW/g`
 |===
 
+=== Wireshark
+
+ip link set ${interface} promisc on
+sudo chmod +x /usr/bin/dumpcap
 
 
 ////
