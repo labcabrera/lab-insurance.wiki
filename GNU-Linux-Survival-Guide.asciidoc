@@ -211,8 +211,8 @@ export HTTPS_PROXY=$http_proxy
 
 [cols="1,3"]
 |===
-|Install image                          | `docker pull ${imageName:version} `
-|Run image                              | `docker run ${options} image'
+|Install image                          | `docker pull ${imageName:version}`
+|Run image                              | `docker run ${options} image`
 |Stop container                         | `docker stop ${containerId}`
 |Stop all containers                    | `docker stop $(docker ps -a -q)`
 |Display all images                     | `docker images`
