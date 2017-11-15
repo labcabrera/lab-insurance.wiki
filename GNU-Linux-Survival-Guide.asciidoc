@@ -213,6 +213,7 @@ export HTTPS_PROXY=$http_proxy
 |===
 |Install image                          | `docker pull ${imageName:version}`
 |Run image                              | `docker run ${options} image`
+|Run image                              | `docker run -i --name ${name} -p`
 |Stop container                         | `docker stop ${containerId}`
 |Stop all containers                    | `docker stop $(docker ps -a -q)`
 |Display all images                     | `docker images`
@@ -222,6 +223,19 @@ export HTTPS_PROXY=$http_proxy
 |Open container bash console            | `docker exec -it ${containerName} bash`
 |Remove image                           | `docker rmi (-f) ${imageId}`
 |Remove all containers                  | `docker rm $(docker ps -a -q)`
+|===
+
+----
+docker run -i --name {name} -h {hostName} -p 1234:1234 -p 5678:5678 -t -v ${source}/${target ${imageName}:${imageVersion}
+----
+
+[cols="1,3"]
+|===
+| -i         | interactive
+| --name     | container name
+| -h         | container host name
+| -t         | allocate a pseudo-TTY
+| -v         | volumes
 |===
 
 ////
