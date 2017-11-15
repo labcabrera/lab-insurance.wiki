@@ -226,7 +226,11 @@ export HTTPS_PROXY=$http_proxy
 |===
 
 ----
-docker run -i --name {name} -h {hostName} -p 1234:1234 -p 5678:5678 -t -v ${source}/${target ${imageName}:${imageVersion}
+docker run -i -t
+  --name {name} -h {hostName}
+  -p 1234:1234 -p 5678:5678
+  -v ${source}/${target
+  ${imageName}:${imageVersion}
 ----
 
 [cols="1,3"]
