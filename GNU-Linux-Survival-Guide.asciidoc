@@ -102,6 +102,18 @@ Alternative usage:
 |Find duplicates                   | `fdupes ${folder}`
 |===
 
+=== Linux structure
+
+|===
+|/dev                   | Devices
+|/etc                   | Configuration and startup scripts
+|/lib                   | System libraries
+|/opt                   | Optional applications
+|/usr                   | Applications and files shared by users
+|/var                   | Variable files such as database records
+|/srv                   | Service data
+|===
+
 [[process-management]]
 == Process management
 
