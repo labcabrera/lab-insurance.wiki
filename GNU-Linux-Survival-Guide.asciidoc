@@ -201,7 +201,7 @@ export HTTPS_PROXY=$http_proxy
 |Eclipse cleanup            | `find . \( -name ".settings" -or -name ".project" -or -name ".classpath" \) -exec rm -rI {} +`
 |===
 
-==== Red color bash prompt
+*Red color bash prompt*
 .bashrc
 ----
 PS1='${debian_chroot:+($debian_chroot)}\[\033[01;31m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ '
