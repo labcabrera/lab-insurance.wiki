@@ -10,7 +10,8 @@ co
 
 [cols="1,3"]
 |===
-|Display all            | `cut -d: -f1 /etc/passwd`
+|Display all            | `cut -d: -f1 /etc/passwd` +
+  `echo user:pass | chpasswd`
 |Create                 | `useradd -G ${g01,g02,g03...} ${user}`
 |Change password        | `passwd ${user}`
 |Display user groups    | `id ${username}`
