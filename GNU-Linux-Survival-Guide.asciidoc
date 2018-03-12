@@ -431,6 +431,15 @@ set mouse=v
 set ruler
 ----
 
+== Download x509 untrusted certificate
+
+[source,bash]
+----
+openssl s_client -connect $HOST:$PORT | sed -ne '/-BEGIN CERTIFICATE-/,/-END CERTIFICATE-/p' >> $FILE
+openssl x509 -in $FILE -text
+update-ca-certificates
+----
+
 
 ////
 
