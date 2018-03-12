@@ -246,9 +246,12 @@ PS1='${debian_chroot:+($debian_chroot)}\[\033[01;31m\]\u@\h\[\033[00m\]:\[\033[0
 |Remove image                           | `docker rmi (-f) ${imageId}`
 |Remove all containers                  | `docker rm $(docker ps -a -q)`
 |Push private server                    | `docker tag ${image} ${host}/username/name:tag` +
-  `docker login ${host}` +
-  `docker push name:tag`
+                                          `docker login ${host}` +
+                                          `docker push name:tag`
+|Export and import                      | `docker -o imageName.tar imagename:version` +
+                                          `docker load < imageName.tar`
 |===
+
 
 ----
 docker run -i -t
