@@ -183,11 +183,25 @@ Deprecated
 === Configure proxy
 ----
 #!/bin/bash
-# execute using ". ./set-proxy"
-export http_proxy="http://{user}:{password}@{host}:{port}" // <1>
-export https_proxy=$http_proxy
-export HTTP_PROXY=$http_proxy
-export HTTPS_PROXY=$http_proxy
+
+# execute using ". ./set-proxy (enable|disable)"
+case "$1" in
+  enable)
+    export http_proxy="http://{user}:{password}@{host}:{port}" // <1>
+    export https_proxy=$http_proxy
+    export HTTP_PROXY=$http_proxy
+    export HTTPS_PROXY=$http_proxy
+    ;;
+  disable)
+    unset http_proxy
+    unset https_proxy
+    unset HTTP_PROXY
+    unset HTTPS_PROXY
+    ;;
+  *)
+    echo "Usage . $0 (enable|disable)"
+    exit 1
+esac
 ----
 <1> `user:password` is not mandatory on anonymous proxy.
 
