@@ -1,323 +1,497 @@
-= Torneo GT 2018-03-31
+= GNU/Linux Survival Guide
 :data-uri:
 :toc:
-:toclevels: 1
+:toclevels: 3
+co
+[[user-management]]
+== User management
 
-// ------------------------------------------------------------------------------------------------
+=== Users
 
-== Lista Imperial: Marines Repulsors
-
-=== Composicion principal
-
-* 3x Repulsors
-* Bob
-* 3x Eversors
-* 2x Callidus
-* Tecnomarine
-* 3 servidores
-
-=== Modo de juego
-
-Bueno, este matchup básicamente consiste en no desaparecer bajo la saturación de fuego. La tabla de
-daño de unidades es:
-
-.vs-repulsor (r8 w16 3+)
+[cols="1,3"]
 |===
-| Impactos           | Disparos | Impactos | Fuerza | Dmg   | Sv
-| 10 Dr F8           | 10       | 6.67     | 3.33   | 10    |  6.67
-| 10 Dr F8 Guia      | 10	      | 7.78     | 3.89   | 11.67 |  7.78
-| 10 Dr F8 Guia Doom | 10	      | 7.77     | 5.83   | 17.5  | 11.67
+|Display all            | `cut -d: -f1 /etc/passwd`
+|Create                 | `useradd -G ${g01,g02,g03...} ${user}`
+|Change password        | `passwd ${user}` +
+                          `echo user:pass \| chpasswd`
+|Display user groups    | `id ${username}`
+|Add to group           | `usermod -a -G ${group} ${user}`
+|Logged Users           | `w`
 |===
 
-Con lo que podemos acabar con un Repulsor por turno con los reapers mientras el resto de unidades
-intentan estar fuera de rango de estos monstruos.
+=== Groups
 
-El problema será impedir que los asesinos traben en combate a los reapers. En el momento en el que
-los asesinos se acerquen podran ser freidos a smites con aquellos poderes psiquicos que no sean muy
-necesarios para el funcionamiento de la partida.
-
-La unidad de motos no pueden trabar en combate a los repulsors dado que tienen la keyword FLY y
-pueden destrabarse y disparar. 
-
-=== Reminder
-
-* Revisar que estratagemas tienen disponibles los marines
-
-// ------------------------------------------------------------------------------------------------
-
-== Lista Imperial: Scions con Custodes
-
-=== Composición principal
-
-* Comandante
-* 3x <<tempestor-prime,Tempestor Prime>>
-* 3x Infanteria con mortero
-* 3x 5 Scion (una con fusión y 2 con plasma)
-* 3x Tempestus Scion (una con fusion y 2 con plasma)
-* 10 veteranos con 3 lanzallamas
-* 2x Hellhound con multimelta
-* 2x Sentinel con multilaser
-* 3x Escuadra de 3 morteros
-* Transporte Taurox
-* 3x Shield-Captain en moto
-
-=== Modo de juego
-
-Lidiar con los 500 puntos de capitanes en moto mientras no soy arrasado con los morteros. Las
-estrellas de mi lista son los 3 tempest launcher que disparan sin vision para neutralizar las
-unidades de infanteria y la unidad de guardianes con despliegue rapido para acabar con los
-scions.
-
-Tengo que revisar mejor el funcionamiento de las motos de los custodes.
-
-=== Reminder
-
-Revisar los codex porque no los conozco en detalle y no se que estratagemas va a utilizar.
-
-// ------------------------------------------------------------------------------------------------
-
-== Lista Imperial: Guardia Imperial
-
-=== Composición principal
-
-* Comandante
-* Tempestor Prime
-* 3x 10 Scions con 4 plasma
-* 3x 10 Veteranos con 3 plasma y una con fusion
-* Vindicare
-* Vendetta con doble twin lasscannon + lasscannon
-* Vulture con twin punishing gatling heavy bolter
-* Lord commissar
-* Oficial de la flota
-* 2x 7 ratlings
-* 2x Valkyries con lasscannon hellstrike missile
-
-=== Reminder
-
-Las valkyrias van con lascannon impactando de base a 4+, misiles y tienen capacidad de Transporte
-de 12 unidades.
-
-
-// ------------------------------------------------------------------------------------------------
-
-== Lista Imperial: Salamandras
-
-=== Composición principal
-
-* 2 Capitanes y dos libreros
-* 2x 5 intercesors con lanzagranadas
-* 2x 5 scouts con sniper rifle
-* 2x 5 tacticals con heavy bolter
-* Land speeder con lanzallamas pesado y typhoon launcher
-* Devastadores con doble lanzamisiles y doble cañon laser
-* Whirlwind
-* 3 dreads con lanzamisiles y doble cañon laser
-
-
-== Lista Imperial: Ultramarines sin Bob
-
-=== Composición principal
-
-* Teniente, Librero, Apotecario, Anciano
-* 2x 5 intercesors con lanzagranadas
-* 5 exploradores con un bolter pesado
-* 3 interceptors con exterminador de plasma
-* 3 motos con fusion
-* 5 hellblasters con incinerador de plasma
-* Cañon tormenta
-* Land raider excelsior con doble twin laser cannon
-* 3 agressors con puño combate
-* 4 veteranos con fusion
-
-=== Modo de juego
-
-Freirle a tiros
-
-// ------------------------------------------------------------------------------------------------
-
-== Lista Chaos: Mortarion y Great Unclean One
-
-=== Composición principal
-
-* Mortarion
-* Gran inmundicia
-* Poxbringer (revisar)
-* Sloppity Bilepiner (revisar)
-* 3x 4 Nurgletes
-* Chaos lord termi
-* 2x Principe alado de nurgle con talons
-* 4x Guadañeros
-
-=== Modo de juego
-
-Freir a tiros a mortarion.
-
-=== Reminder
-
-Revisar codex demon
-
-// ------------------------------------------------------------------------------------------------
-
-== Lista Chaos: Mortarion con termis
-
-===
-
-* Mortarion
-* Principe volador
-* 9 termis con plasma
-* Comandante renegado
-* Poxbringer
-* Spoilpox scrivener
-* 2x 3 nurgletes
-* 2x 27 plaguebearers
-
-=== Modo de juego
-
-Muerto morti muerta la plaga.
-
-== Lista Chaos: Mortarion mecanizada
-
-=== Composicion
-
-* Mortarion
-* Cosas duras
-
-
-// ------------------------------------------------------------------------------------------------
-
-== Lista Tyranid
-
-=== Composición principal
-
-* 2x Flyrant con devoradores
-* Swarmlord
-* Malanthrope
-* 2x 20 genestealers con talons
-* 2x 3 Ripper swarms
-* 6 balleneros
-* 3 guards c/c
-* 2x 3 Meiotic spores
-* 1 Mucolid spore
-
-// ------------------------------------------------------------------------------------------------
-
-=== Modo de juego
-
-Básicamente esta lista hay que jugarla en torno al engage brutal que tienen los genestealers con el
-Swarmlord pudiendo mover una auténtica barbaridad.
-
-La saturación de los tiranos alados también será un problema aunque la parte buena es que tiene
-poca FP de modo que con tener a los reapers en cobertura salvarán a 2+.
-
-Los 3 tempest launcher pueden hacer estragos a los genestealers, mientras neutralizo los balleneros
-utilizando las unidades por DR (motos o guardianes).
-
-=== Reminder
-
-Carga en turno uno con una unidad de genestealers
-
-== Lista Tau Nacho
-
-=== Composición principal
-
-* Cadre
-* 2x Coldstar (3 fusion blaster)
-* 3x Fire warriors Shas'ui con marker drones
-* 2x Riptide con heavy burst cannon / 2 smart missiles
-* 2x 3 Stealth batlesuites con fusion blaster / 2 burst cannon
-* 1 Ghostskeel
-* 3x 5 shield drones
-* 3x 7 Pathfinders
-
-=== Modo de juego
-
-No dejar nada vivo
-
-== Lista Tau 1
-
-=== Composición principal
-
-== Lista Tau 2
-
-=== Composición principal
-
-== Lista Aeldari: Craftworld Ynnari
-
-=== Composición principal
-
-* Yncarne
-* Ulthran
-* Yvraine
-* Solitaire
-* 2x warlocks, spiritseer
-* 9 lanzas
-* 10 reapers
-* 2x 5 rangers, 5 avengers
-* 2x serpents shuriken
-
-=== Modo de juego
-
-Esta lista es de papel. Hay que tener cuidado con el despliegue de los reapers y las motos, para lo
-que jugaremos con una unidad o dos de 5 reapers en la mesa a 7' del vidente para poder disparar
-cuando salga por despliegue rapido.
-
-El solitario con su enorme movilidad puede ser un problema a la hora de trabar a nuestras unidades,
-aunque si se acerca demasiado debería morir a base de smites.
-
-Yncarne no parece una gran amenaza dado que cuando entra no puede cargar ese turno y disponemos
-de suficiente poder de fuego como para eliminarla fácilmente.
-
-Hay que posicionar adecuadamente nuestros psiquicos para mantenerlos fuera del rango de dispel,
-algo que para los guardianes agresivos de guardianes por ejemplo será complicado.
-
-Hay que tener en cuenta que lleva Ulthwé, de modo que los serpents son algo más duros que los
-nuestros:
-
-.vs-serpent-ulthwe (r7 w13 3+ nd6)
+[cols="1,3"]
 |===
-| Unidad             | Disparos | Impactos | Fuerza |	Dmg [1] | Sv   | NDolor
-| 10 Dr F8           | 10       | 6.67     | 4.44   |  8.89   | 5.92 | 4.94
-| 10 Dr F8 Guia	     | 10       | 7.78     | 5.18   | 10.37   | 9.91 | 5.76
-| 10 Dr F8 Guia Doom | 10       | 7.78     | 6.05   | 12.09   |	8.06 | 6.72
+|List                   | `groups`
+|Display all            | `cut -d: -f1 /etc/group`
+|Create group           | `groupadd ${group}`
 |===
-[1]: El daño 3 pasa a ser daño 2 por el escudo del serpent.
 
-De modo que si la unidad de 10 Dr va embarcada deberemos dedicar cerca de 30 disparos de reapers
-para acabar con el serpent.
+=== Set a memory quote per user
 
-=== Reminder
+./etc/security/limits.conf
+----
+${username}          hard    as              6500000
+----
 
-* Estratagema despliegue rápido (reapers si no van embarcados, lanzas)
-* Estratagema disparar despliegue rápido
+[[file-system]]
+== File system
 
-// ------------------------------------------------------------------------------------------------
+=== Permissions
+    chmod (-R) 400 ${resource}
 
-== Lista Aeldari: Cratfworld
+[width="50%", options="header"]
+|===
+|Octal    | Binary   | File mode
+|`0`      | `000`    | `---`
+|`1`      | `001`    | `--x`
+|`2`      | `010`    | `-w-`
+|`3`      | `011`    | `-wx`
+|`4`      | `100`    | `r--`
+|`5`      | `101`    | `r-x`
+|`6`      | `110`    | `rw-`
+|`7`      | `111`    | `rwx`
+|===
 
-=== Composición principal
-
-* Farseer, warlock
-* Autarch
-* 2x 7 rangers, 2x 10 guardians, 7 avengers
-* 2x 5 windraiders
-* 3 lanzas
-* 2x 2 war walkers con doble lanzas 
-* 2x serpents con starcannon
-* 2x crimson hunters
-
-=== Modo de juego
-
-Esta lista no plantea a priori una gran amenaza. Básicamente el problema será neutralizar los windraiders
-porque el resto de la lista, si bien tiene buen disparo antitanque no es capaz de neutralizar de forma
-eficiente las unidades de infantería.
-
-El autarch con warp generator lleva la marca de sniper y utiliza un reaper launcher. Esta unidad es
-particularmente molesta. Es personaje con 5W 3+/4++ 
+Alternative usage:
+    chmod (+|-) (w|r|x) ${resource}
 
 
-== Listado de unidades
+=== Basic operations
 
-[[tempestor-prime]]
-=== Tempestor Prime
-\~50 puntos. Despliegue rapido. Mejoras para poder lanzar varias ordenes por turno.
-R3 W4 4+   
+[cols="1,3"]
+|===
+|Change file owner          | `chown (-R) user:group ${resource}`
+|Symbolic link creation     | `ln -s ${resource} ${link}`
+|Folder size                | `du -sh ${folder}`
+|Text replace               | `sed -i 's/xxx/yyy/g' *.txt`
+|File system disk space     | `df -h`
+|File monitoring            | `tail -f ${file}`
+|Mount                      | `mount /dev/{sdax} /home/user/folder`
+|Umount                     | `umount /home/user/folder`
+|Mount SSH                  | `sshfs user@host:/home/user /mnt/folder`
+|Safe delete                | `shred -f -n ${count} -u ${resources}`
+|===
+
+=== File search
+
+[cols="1,3"]
+|===
+|Find by name                       | `find ${basePath} -name ${filename}`
+|Find by name and execute action    | `find ${basePath} -name ${filename} -exec rm -r {} +`
+|Find by content (grep)             | `grep -R ${keyword} ${basePath}`
+|Find by content (find)             | `find ${basePath} -name ${filename} -exec grep ${keyword} {} +`
+|Count occurrences                  | `grep -R ${keyword} ${basePath} \| wc -l`
+|===
+
+=== Compress and extract files
+
+[options="header",cols="2,3,3"]
+|===
+|Format       |Compress                            |Extract
+|gzip/bzip2   |`tar -cvzf ${target} ${source}`     |`tar -xvzf ${source}`
+|zip          |`zip ${target} ${source}`           |`unzip -qq ${source}`
+|7z           |`7z a `${target} ${source}`         |`7z x ${source}`
+|===
+
+=== Management
+
+[cols="1,3"]
+|===
+|Delete old files                  | `find ${basePath} -mtime +{days} -exec rm {} +`
+|Find duplicates                   | `fdupes ${folder}`
+|===
+
+=== Linux structure
+
+|===
+|/dev                   | Devices
+|/etc                   | Configuration and startup scripts
+|/lib                   | System libraries
+|/opt                   | Optional applications
+|/usr                   | Applications and files shared by users
+|/var                   | Variable files such as database records
+|/srv                   | Service data
+|===
+
+[[process-management]]
+== Process management
+
+[cols="1,3"]
+|===
+|Process list           | `ps -fea (\| grep ${expression})`
+|Memory usage           | `free -m`
+|Process resources      | `lsof -p ${processId}`
+|Force release memory   | `sync && sysctl -w vm.drop_caches=3`
+|Disk transfer rate     | `sudo hdparm -t /dev/sda5`
+|===
+
+=== Remove existing service
+    update-rc.d -f ${servicename} remove
+
+
+== Package and distribution management
+
+[cols="1,3"]
+|===
+|Install package from deb archive       | `dpkg -i foo.deb`
+|List installed packages                | `dpkg-query -l 'foo*'`
+|User manual search                     | `apropos ${keyword}`
+|Determine distro and kernel            | `uname -a ; cat /proc/version`
+|Search program folder                  | `whereis ${programName}`
+|RPM to DEB                             | `alien --to-dev filename.rpm`
+|===
+
+[[networking]]
+== Networking
+
+[cols="1,3"]
+|===
+|Network interfaces                  | `ip addr`
+|Route table                         | `ip route list`
+|DNS configuration                   | `cat /etc/resolv.conf`
+|SSH file copy                       | `scp file user@host:/home/user/file`
+|SSH tunneling                       | `ssh -L 3307:localhost:3306  root@10.1.1.12 -N -f`
+|TCP Traceroute                      | `tcptraceroute -i wlan1 -w1 {host}`
+|===
+
+////
+Deprecated
+    netstat -npl
+    netstat -puta
+    netstat -r
+////
+
+=== nmap
+
+[cols="1,3"]
+|===
+|Port scan                      | `nmap -p ${portinit}-${portEnd}`
+|Silent port scan               | `nmap -sS ${host}`
+|IP range scan                  | `nmap -sP ${rango:=192.186.1.1-255}`
+|OS detection                   | `nmap -O ${host}`
+|===
+
+=== DNS
+/etc/resolv.conf 
+
+=== Date sync
+/etc/ntp.conf
+
+
+=== Configure proxy
+----
+#!/bin/bash
+
+# execute using ". ./set-proxy (enable|disable)"
+case "$1" in
+  enable)
+    export http_proxy="http://{user}:{password}@{host}:{port}" // <1>
+    export https_proxy=$http_proxy
+    export HTTP_PROXY=$http_proxy
+    export HTTPS_PROXY=$http_proxy
+    ;;
+  disable)
+    unset http_proxy
+    unset https_proxy
+    unset HTTP_PROXY
+    unset HTTPS_PROXY
+    ;;
+  *)
+    echo "Usage . $0 (enable|disable)"
+    exit 1
+esac
+----
+<1> `user:password` is not mandatory on anonymous proxy.
+
+== Utilities and apps
+
+=== General
+
+[cols="1,3"]
+|===
+|JSON pretty print file     | `cat unformatted.json \| python -m json.tool > formatted.json`
+|JSON pretty print curl     | `curl -s http://host/resource \| python -m json.tool`
+|Eclipse cleanup            | `find . \( -name ".settings" -or -name ".project" -or -name ".classpath" \) -exec rm -rI {} +`
+|===
+
+*Red color bash prompt*
+
+.bashrc
+----
+PS1='${debian_chroot:+($debian_chroot)}\[\033[01;31m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ '
+----
+
+=== git
+
+[cols="1,3"]
+|===
+|Update                         | `git fetch; git pull`
+|Local commit                   | `git commit (-a\|${fileFilter}) -m "Comments"`
+|List branches                  | `git branch -a`
+|Create local branch            | `git checkout -b branchName`
+|Switch branch                  | `git checkout branchName`
+|Override local changes         | `git fetch --all; git reset --hard origin/master`
+|Initialize local repo          | `git init`
+|Create patch                   | `git diff > name.patch`
+|Apply patch                    | `git apply name.patch`
+|Export master                  | `git archive master \| gzip > latest.tgz`
+|Determine URL                  | `git remote show origin`
+|Determine URL (broken ref)     | `git config --get remote.origin.url`
+|Create tag                     | `git tag -a v1.0.0 -m "Version 1.0.0"`
+|Push tag                       | `git push origin v1.0.0`
+|===
+
+=== docker
+
+[cols="1,3"]
+|===
+|Install image                          | `docker pull ${imageName:version}`
+|Run image                              | `docker run ${options} image`
+|Run image                              | `docker run -i --name ${name} -p`
+|Stop container                         | `docker stop ${containerId}`
+|Stop all containers                    | `docker stop $(docker ps -a -q)`
+|Display all images                     | `docker images`
+|Display running containers             | `docker ps`
+|Display all containers                 | `docker ps -a`
+|Docker compose start                   | `docker-compose up`
+|Open container bash console            | `docker exec -it ${containerName} bash`
+|Remove image                           | `docker rmi (-f) ${imageId}`
+|Remove all containers                  | `docker rm $(docker ps -a -q)`
+|Push private server                    | `docker tag ${image} ${host}/username/name:tag` +
+                                          `docker login ${host}` +
+                                          `docker push name:tag`
+|Export and import                      | `docker save -o imageName.tar imagename:version` +
+                                          `docker load < imageName.tar`
+|===
+
+
+----
+docker run -i -t
+  --name {name} -h {hostName}
+  -p 1234:1234 -p 5678:5678
+  -v ${source}/${target
+  ${imageName}:${imageVersion}
+----
+
+[cols="1,3"]
+|===
+| -i         | interactive
+| --name     | container name
+| -h         | container host name
+| -t         | allocate a pseudo-TTY
+| -v         | volumes
+|===
+
+////
+=== Samba
+
+=== Montar unidad de red
+[source,bash]
+----
+smbmount //hsost/resorce ${folder} -o rw,username=xxxpassword=xxx
+----
+////
+
+=== mysql
+
+[cols="1,3"]
+|===
+|Execute SQL                            | `-u root -proot --execute="show databases"`
+|Backup                                 | `mysqldump -u {user} -p{password} schemaName > file.sql`
+|Restore / execute script               | `mysqldump -u {user} -p{password} schemaName < file.sql`
+|===
+
+=== vi
+
+[cols="1,3"]
+|===
+|Exit                            | `:q`
+|Exit !save                      | `:q!`
+|Exit and save                   | `:wq`
+|Undo                            | `<esc>+u`
+|Delete curred line              | `dd`
+|Insert new line                 | `<ctrl>+j`
+|Search                          | `/ {key}`
+|Search backward                 | `? {key}`
+|Replace first                   | `:s/OLD/NEW`
+|Globally (all) on current line  | `:s/OLD/NEW/g`
+|Between two lines               | `:#,#s/OLD/NEW/g`
+|Every ocurrence in file         | `:%s/OLD/NEW/g`
+|===
+
+=== Wireshark
+
+ip link set ${interface} promisc on
+sudo chmod +x /usr/bin/dumpcap
+
+
+////
+
+# apt-get ---------------------------------------------------------------------
+    apt-get autoremove
+    apt-get install sun-java6-jdk
+    apt-get install ubuntu-restricted-extras
+
+    apt-get dist-update (cuidado, puede eliminar paquetes que necesitemos)
+
+# Deshabilitar ipv6 -----------------------------------------------------------
+    vi /etc/modprobe.d/blacklist
+    > añadir al final la linea:
+    blacklist ipv6
+    > para asegurarnos ejecutamos
+    ip a | grep inet6
+
+# Programa para editar la configuracion de los servicios ----------------------
+    sudo apt-get install sysv-rc-conf
+    syssv-rc-conf
+    > visualizaremos una aplicacion con los runlevels de cada servicio
+
+////
+
+
+
+
+
+=== Configure defaults applications
+
+----
+#!/bin/bash
+
+# Use this command to query media type:
+# xdg-mime query filetype ${file}
+
+DEFAULT_TEXT_EDITOR=code.desktop
+
+xdg-mime default firefox.desktop text/xml
+xdg-mime default ${DEFAULT_TEXT_EDITOR} text/plain
+xdg-mime default ${DEFAULT_TEXT_EDITOR} application/xml
+xdg-mime default ${DEFAULT_TEXT_EDITOR} application/json
+xdg-mime default ${DEFAULT_TEXT_EDITOR} text/x-java
+xdg-mime default ${DEFAULT_TEXT_EDITOR} application/x-shellscript
+xdg-mime default ${DEFAULT_TEXT_EDITOR} text/x-python
+xdg-mime default ${DEFAULT_TEXT_EDITOR} text/markdown
+
+echo "Default applications:"
+
+cat ~/.local/share/applications/mimeapps.list
+----
+
+=== SSH login without password prompt
+
+Option 1: edit ~/.netrc with following format:
+
+----
+machine ${host}
+login ${username}
+password ${password}
+----
+
+Option 2:
+
+----
+#!/usr/bin/expect
+spawn scp ${source} user@host:${target}
+expect "*password:"
+send "changeit\r"
+interact
+----
+
+=== PostgreSQL
+
+.backup-restore-script.sh
+----
+#!/usr/bin/env bash
+
+echo "PostGree backup helper"
+
+DATABASE='performance'
+SCHEMA_NAME='public'
+SYS_USER='postgres'
+HOST='localhost'
+USER='performance'
+FILE='dump-performance-postgresql'
+
+read -p "Options: (C)reate; (R)estore: " OPTION
+
+if [ $OPTION = "C" ]
+then
+    echo "Creating backup"
+    rm $FILE
+    pg_dump $DATABASE -h $HOST -U $USER -W > $FILE
+elif [ $OPTION = "R" ]
+then
+    echo "Restoring backup"
+    echo "DROP SCHEMA public CASCADE;"
+    psql $DATABASE -h $HOST -U $SYS_USER -c 'DROP SCHEMA public CASCADE;'
+    echo "CREATE SCHEMA public AUTHORIZATION performance;"
+    psql $DATABASE -h $HOST -U $SYS_USER -c 'CREATE SCHEMA public AUTHORIZATION performance;'
+    psql $DATABASE -h $HOST -U $USER -W < $FILE
+    rm -r /KISS/performance/local
+else
+    echo "Invalid option"
+fi
+----
+
+== Common configuration preferences
+
+~/.vimrc
+----
+color slate
+
+syntax on
+
+set paste
+set hlsearch
+set mouse=v
+set ruler
+----
+
+== Download x509 untrusted certificate
+
+[source,bash]
+----
+openssl s_client -connect $HOST:$PORT | sed -ne '/-BEGIN CERTIFICATE-/,/-END CERTIFICATE-/p' >> $FILE
+openssl x509 -in $FILE -text
+update-ca-certificates
+----
+
+
+////
+
+Generar un pendrive bootable a partir de una ISO
+
+http://rufus.akeo.ie/ (windows)
+
+Ok after some research I've figured out a solution, and I'll go through it step by step. Problem was two-fold.
+Plug in the USB flash drive and determine the device it's mounted on with the command:
+sudo fdisk -l
+
+
+This time around it was /dev/sdc1 for me, so I'll use that as my example.
+Umount the device
+umount /dev/sdc1
+
+
+Not sure if necessary but I formatted the drive in FAT32, just in case
+sudo mkdosfs -n 'USB-Drive-Name' -I /dev/sdc -F 32
+
+
+Now my ISO was using isolinux not syslinux. I knew it worked with CDs so I figured out that I needed to call the isohybrid command, which allows for an ISO to be recognized by the BIOS from a hard drive.
+isohybrid filename.iso
+
+
+You can find out more about this command here, but this was the cause of the message "Missing Operating System" The first problem was fixed, but now it said "isolinux.bin was missing or corrupt"
+The next step is to copy the iso. My second problem lay here, where I was copying to the partition, sdc1, not the device, sdc.
+sudo dd if=filename.iso of=/dev/sdc bs=4k
+
+
+This seems to work just fine, but the forum where I got the last fix, it was recommended to do the following before unplugging the device:
+sync
+sudo eject /dev/sdc
+
+////
+
+
+ 
