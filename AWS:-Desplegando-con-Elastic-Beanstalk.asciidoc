@@ -1,6 +1,6 @@
 = AWS Elastic Beanstalk
 
-La forma más rápida de desplegar microservicios que he encontrado es utilizando AWS Elastic Beanstalk (siempre y cuando estos no requieran demasiada infraestructura).
+La forma más rápida de desplegar microservicios en AWS que he encontrado es utilizando AWS Elastic Beanstalk (siempre y cuando estos no requieran demasiada infraestructura). No es la mejor, aunque para determinados casos puede ser la opcion más sencilla ya que no requiere la configuración de un cluster de ECS, crear nuestra VPC, etc.
 
 Actualmente lo estoy utilizando para el servidor de configuración y el registro de eureka.
 
