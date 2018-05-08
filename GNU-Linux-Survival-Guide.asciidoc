@@ -125,6 +125,7 @@ Alternative usage:
 |Process resources      | `lsof -p ${processId}`
 |Force release memory   | `sync && sysctl -w vm.drop_caches=3`
 |Disk transfer rate     | `sudo hdparm -t /dev/sda5`
+|Display environment    | `env`
 |===
 
 === Remove existing service
