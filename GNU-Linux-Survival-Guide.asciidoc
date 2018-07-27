@@ -241,8 +241,8 @@ PS1='${debian_chroot:+($debian_chroot)}\[\033[01;31m\]\u@\h\[\033[00m\]:\[\033[0
 |Export master                  | `git archive master \| gzip > latest.tgz`
 |Determine URL                  | `git remote show origin`
 |Determine URL (broken ref)     | `git config --get remote.origin.url`
-|Create tag                     | `git tag -a v1.0.0 -m "Version 1.0.0"`
-|Push tag                       | `git push origin v1.0.0`
+|Create tag                     | `git tag -a 1.0.0 -m "Version 1.0.0"`
+|Push tag                       | `git push origin 1.0.0`
 |===
 
 === docker
