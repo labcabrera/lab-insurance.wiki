@@ -245,6 +245,19 @@ PS1='${debian_chroot:+($debian_chroot)}\[\033[01;31m\]\u@\h\[\033[00m\]:\[\033[0
 |Push tag                       | `git push origin 1.0.0`
 |===
 
+=== git flow
+
+----
+git flow init -d
+git flow feature start foo
+git commit ...
+git flow feature finish foo
+git flow release start 0.1.0
+git commit ...
+git flow release finish 0.1.0
+git flow release publish 0.1.0
+----
+
 === docker
 
 [cols="1,3"]
