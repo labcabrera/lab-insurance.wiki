@@ -274,7 +274,7 @@ git flow release publish 0.1.0
 |Open container bash console            | `docker exec -it ${containerName} bash`
 |Remove image                           | `docker rmi (-f) ${imageId}`
 |Remove images                          | `docker rmi $(docker images -q labcabrera/*)`
-|Cleanup images                         | `docker rmi -f $(docker images | grep "<none>" | awk "{print \$3}")`
+|Cleanup images                         | `docker rmi -f $(docker images \| grep "<none>" \| awk "{print \$3}")`
 |Remove all containers                  | `docker rm $(docker ps -a -q)`
 |Push private server                    | `docker tag ${image} ${host}/username/name:tag` +
                                           `docker login ${host}` +
