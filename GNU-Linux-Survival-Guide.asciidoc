@@ -126,6 +126,7 @@ Alternative usage:
 |Force release memory   | `sync && sysctl -w vm.drop_caches=3`
 |Disk transfer rate     | `sudo hdparm -t /dev/sda5`
 |Display environment    | `env`
+|Process monitor        | `top` (use E to cycle memory format)
 |===
 
 === Remove existing service
